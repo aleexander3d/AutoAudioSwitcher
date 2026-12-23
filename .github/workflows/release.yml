@@ -17,13 +17,18 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Compile AutoAudioSwitcher.exe
-        shell: pwsh
+        shell: powershell
         run: |
           $csc = "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
           $wpf = "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\WPF"
           & $csc /nologo /target:winexe /optimize+ /warn:4 `
             /win32icon:app.ico `
-            /reference:System.Windows.Forms.dll,System.Drawing.dll,"$wpf\PresentationFramework.dll","$wpf\PresentationCore.dll","$wpf\WindowsBase.dll",System.Xaml.dll `
+            /r:System.Windows.Forms.dll `
+            /r:System.Drawing.dll `
+            /r:"$wpf\PresentationFramework.dll" `
+            /r:"$wpf\PresentationCore.dll" `
+            /r:"$wpf\WindowsBase.dll" `
+            /r:System.Xaml.dll `
             /out:AutoAudioSwitcher.exe `
             *.cs
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
