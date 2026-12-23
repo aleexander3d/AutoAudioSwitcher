@@ -2,6 +2,10 @@
 
 [Read in English](README.md)
 
+[![Descargar AutoAudioSwitcher.exe](https://img.shields.io/badge/Descargar-AutoAudioSwitcher.exe_(%C3%9Altima_versi%C3%B3n)-2563EB?style=for-the-badge&logo=windows)](https://github.com/aleexander3d/AutoAudioSwitcher/releases/latest/download/AutoAudioSwitcher.exe) [![Manuales y Releases](https://img.shields.io/badge/Releases_y_Manuales_PDF-v1.0.0-1E3A5F?style=for-the-badge)](https://github.com/aleexander3d/AutoAudioSwitcher/releases/latest)
+
+> ¿Buscas el `.exe` listo para usar? Usa el botón de arriba (o **Releases** a la derecha) — el botón verde **Code -> Download ZIP** de GitHub solo descarga el código fuente.
+
 Windows sigue marcando los receptores USB de 2.4 GHz como "conectados" aunque apagues los cascos. Por eso nunca vuelve solo a los altavoces, Discord se queda pillado en otra salida y al enchufar un mando (por ejemplo el de la Play) te roba el audio predeterminado.
 
 AutoAudioSwitcher es un único `.exe` portable de ~243 KB que consulta el estado real de encendido del casco por HID (o usa el estado nativo de Windows en Bluetooth y cable) y cambia automáticamente tanto la salida de audio como el micrófono predeterminados.
