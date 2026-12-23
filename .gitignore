@@ -1,0 +1,7 @@
+config.ini
+manual_assets/
+*.exe
+*.tmp
+*.pdb
+bin/
+obj/
