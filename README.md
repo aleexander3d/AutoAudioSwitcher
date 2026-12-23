@@ -2,6 +2,10 @@
 
 [Leer en español](README.es.md)
 
+[![Download AutoAudioSwitcher.exe](https://img.shields.io/badge/Download-AutoAudioSwitcher.exe_(Latest)-2563EB?style=for-the-badge&logo=windows)](https://github.com/aleexander3d/AutoAudioSwitcher/releases/latest/download/AutoAudioSwitcher.exe) [![Manuals & Releases](https://img.shields.io/badge/Releases_%26_PDF_Manuals-v1.0.0-1E3A5F?style=for-the-badge)](https://github.com/aleexander3d/AutoAudioSwitcher/releases/latest)
+
+> Looking for the ready-to-run `.exe`? Use the button above (or **Releases** on the right) — GitHub's green **Code -> Download ZIP** button only contains source code.
+
 Windows keeps 2.4 GHz wireless headset dongles marked as "connected" even when the headset is turned off. Because of that, it never switches back to your speakers on its own, Discord stays stuck on the wrong device, and plugging in a controller can hijack your default output.
 
 AutoAudioSwitcher is a single ~243 KB portable `.exe` that checks the real power state of your headset directly over HID (or uses Windows endpoint state for Bluetooth and wired devices) and switches both your default playback device and microphone automatically.
